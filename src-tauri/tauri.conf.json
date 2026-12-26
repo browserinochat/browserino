@@ -1,6 +1,6 @@
 {
   "productName": "Browserino",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "identifier": "dev.workers.hp1234.browserino",
   "app": {
     "withGlobalTauri": true,
