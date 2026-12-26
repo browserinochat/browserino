@@ -4,7 +4,7 @@
   "description": "Default capability for Browserino",
   "windows": ["main"],
   "remote": {
-    "urls": ["https://browserino.hp1234.workers.dev*"]
+    "urls": ["https://chat.browserino.workers.dev*"]
   },
   "permissions": [
     "core:default",
